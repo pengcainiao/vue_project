@@ -1,29 +1,34 @@
 <template>
-  <div>
+  <div style="position: relative">
     <Particles
         id="tsparticles"
         :particlesInit="particlesInit"
         :particlesLoaded="particlesLoaded"
         :options="options"
     />
+    <div id="app" style="position: absolute;">
+      <HelloWorld msg="Hello, Vite + Vue 3!"/>
+    </div>
   </div>
 </template>
 <script setup lang='ts'>
-import { reactive } from 'vue'
-import { loadFull } from "tsparticles"
-import type { Engine } from 'tsparticles-engine'
+import HelloWorld from './HelloWorld.vue'
 
-const particlesInit = async (engine:Engine) => {
+import {reactive} from 'vue'
+import {loadFull} from "tsparticles"
+import type {Engine} from 'tsparticles-engine'
+
+const particlesInit = async (engine: Engine) => {
   await loadFull(engine)
 }
 
-const particlesLoaded = async (container:any) => {
+const particlesLoaded = async (container: any) => {
   console.log('Particles container loaded', container)
 }
 const options = reactive({
   background: {
     color: {
-      value: '#000' // 粒子颜色
+      value: '#46b6b6',// 粒子颜色
     }
   },
   fpsLimit: 60,
@@ -61,8 +66,8 @@ const options = reactive({
     },
     links: {
       color: '#ffffff', // '#dedede'。线条颜色。
-      distance: 150, // 线条长度
-      enable: true, // 是否有线条
+      distance: 200, // 线条长度
+      enable: false, // 是否有线条
       opacity: 0.5, // 线条透明度。
       width: 1 // 线条宽度。
     },
@@ -82,20 +87,22 @@ const options = reactive({
         enable: true,
         area: 800
       },
-      value: 80 // 粒子数量。
+      value: 30 // 粒子数量。
     },
     opacity: {
-      value: 0.5 // 粒子透明度。
+      value: 0.7 // 粒子透明度。
     },
     shape: {
       type: 'circle' // 可用的粒子外观类型有："circle","edge","triangle", "polygon","star"
     },
     size: {
       random: true,
-      value: 5
+      value: 70
     }
   },
   detectRetina: true
 })
 
 </script>
+
+

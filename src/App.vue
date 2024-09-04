@@ -1,17 +1,21 @@
 <script setup lang="ts">
-import HelloWorld from './components/HomePage.vue'
+import HomePage from './components/HomePage.vue'
+import CrayonClock from './components/TimeClock.vue';
 </script>
 
 <template>
   <header>
-    <HelloWorld />
+    <HomePage />
   </header>
+  <div  style="position: absolute;" class="center">
+    <center> <CrayonClock /></center>
+  </div>
 </template>
 
 <style>
-.particles-container {
-  position: relative;
+.center {
+  margin: auto;
   width: 100%;
-  height: 100vh; /* 充满整个视窗高度 */
+  padding: 10px;
 }
 </style>
