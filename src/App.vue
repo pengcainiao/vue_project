@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import HomePage from './components/HomePage.vue'
 import CrayonClock from './components/TimeClock.vue';
-import Heard from './components/Heard.vue'
+import Head from './components/Head.vue'
 </script>
 
 <template>
@@ -10,7 +10,7 @@ import Heard from './components/Heard.vue'
   </header>
 
   <div>
-    <Heard/>
+    <Head/>
   </div>
   <div style="position: absolute; top:90%" class="center">
     <center>
