@@ -6,13 +6,9 @@
         :particlesLoaded="particlesLoaded"
         :options="options"
     />
-    <div id="app" style="position: absolute;">
-      <HelloWorld msg="Hello, Vite + Vue 3!"/>
-    </div>
   </div>
 </template>
 <script setup lang='ts'>
-import HelloWorld from './HelloWorld.vue'
 
 import {reactive} from 'vue'
 import {loadFull} from "tsparticles"
