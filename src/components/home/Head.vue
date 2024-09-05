@@ -43,7 +43,7 @@ export default {
 }
 
 .nav-item a:hover {
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color: rgba(91, 211, 194, 0.23);
   border-radius: 8px;
 }
 </style>

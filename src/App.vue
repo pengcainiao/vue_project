@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import HomePage from './components/HomePage.vue'
-import CrayonClock from './components/TimeClock.vue';
-import Head from './components/Head.vue'
+import HomePage from './components/home/HomePage.vue'
+import CrayonClock from './components/home/TimeClock.vue';
+import Head from './components/home/Head.vue'
+import Card from "./components/home/Card.vue";
 </script>
 
 <template>
@@ -12,11 +13,15 @@ import Head from './components/Head.vue'
   <div>
     <Head/>
   </div>
+
+    <Card/>
+
   <div style="position: absolute; top:90%" class="center">
     <center>
       <CrayonClock/>
     </center>
   </div>
+
 </template>
 
 <style>
