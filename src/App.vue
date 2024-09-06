@@ -13,8 +13,8 @@ import Card from "./components/home/Card.vue";
   <div>
     <Head/>
   </div>
-
-    <Card/>
+  <router-view />
+  <Card/>
 
   <div style="position: absolute; top:90%" class="center">
     <center>

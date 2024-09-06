@@ -1,8 +1,8 @@
 <template>
   <nav class="navbar">
     <ul class="nav-list">
-      <li class="nav-item"><a href="#">Home</a></li>
-      <li class="nav-item"><a href="#">About</a></li>
+      <li class="nav-item"><router-link to="/">Home</router-link></li>
+      <li class="nav-item"><router-link to="/about">About</router-link></li>
       <li class="nav-item"><a href="#">Services</a></li>
       <li class="nav-item"><a href="#">Contact</a></li>
     </ul>

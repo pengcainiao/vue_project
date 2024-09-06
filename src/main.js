@@ -1,5 +1,10 @@
 import {createApp} from 'vue'
 import App from './App.vue'
+import router from './router'
 import Particles from 'particles.vue3'
 import "@/assets/fonts/font.css"
-createApp(App).use(Particles).mount('#app')
+const app = createApp(App)
+app.use(router)
+app.use(Particles)
+
+app.mount('#app')
