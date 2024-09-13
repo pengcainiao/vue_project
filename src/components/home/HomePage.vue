@@ -1,5 +1,5 @@
 <template>
-  <div style="position: relative">
+  <div style="position: relative;">
     <Particles
         id="tsparticles"
         :particlesInit="particlesInit"
@@ -13,6 +13,7 @@
 import {reactive} from 'vue'
 import {loadFull} from "tsparticles"
 import type {Engine} from 'tsparticles-engine'
+import backgroundImage from '@/assets/background1.jpg'
 
 const particlesInit = async (engine: Engine) => {
   await loadFull(engine)
@@ -23,9 +24,10 @@ const particlesLoaded = async (container: any) => {
 }
 const options = reactive({
   background: {
-    color: {
-      value: '#46b6b6',// 粒子颜色
-    }
+    image: `url(${backgroundImage})`,
+    position: 'center center', // 图像的位置
+    repeat: 'no-repeat', // 图像重复方式
+    size: 'cover' // 图像大小
   },
   fpsLimit: 60,
   interactivity: {

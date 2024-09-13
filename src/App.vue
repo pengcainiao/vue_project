@@ -2,24 +2,25 @@
 import HomePage from './components/home/HomePage.vue'
 import CrayonClock from './components/home/TimeClock.vue';
 import Head from './components/home/Head.vue'
-import Card from "./components/home/Card.vue";
 </script>
 
 <template>
   <header>
     <HomePage/>
   </header>
-
-  <div>
-    <Head/>
-  </div>
-  <router-view />
-  <Card/>
-
   <div style="position: absolute; top:90%" class="center">
     <center>
       <CrayonClock/>
     </center>
+    <div>
+      <Head/>
+    </div>
+    <!-- 备案号 -->
+    <footer>
+      <p style="text-align: center; margin-top: 20px;">
+        <a href="https://beian.miit.gov.cn/" target="_blank" style="color:#ffffff;text-decoration: none;">备案号:鄂ICP备2023017847号-2</a>
+      </p>
+    </footer>
   </div>
 
 </template>
@@ -29,4 +30,5 @@ import Card from "./components/home/Card.vue";
   margin: auto;
   width: 100%;
 }
+
 </style>

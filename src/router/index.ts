@@ -1,5 +1,8 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/AboutView.vue'
+import Card from '../views/Card.vue'
+import Card2 from '../views/Card2.vue'
+import Card3 from '../views/Card3.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -7,16 +10,23 @@ const router = createRouter({
     {
       path: '/',
       name: 'home',
-      component: HomeView
+      component: Card
     },
     {
       path: '/about',
       name: 'about',
-      // route level code-splitting
-      // this generates a separate chunk (About.[hash].js) for this route
-      // which is lazy-loaded when the route is visited.
-      component: () => import('../views/AboutView.vue')
-    }
+      component: HomeView
+    },
+    {
+      path: '/card2',
+      name: 'card2',
+      component: Card2
+    },
+    {
+      path: '/card3',
+      name: 'card3',
+      component: Card3
+    },
   ]
 })
 
