@@ -78,14 +78,16 @@
   display: flex;
   flex-wrap: wrap;
   gap: 2%;
-//background-color: rgba(42, 151, 210, 0.7); padding-left: 10px; /* 左内边距 */
-//padding-right: 8%; /* 右内边距 */
-  //padding-bottom: 26%; /* 右内边距 */
+/*//background-color: rgba(42, 151, 210, 0.7); padding-left: 10px; !* 左内边距 *!
+//padding-right: 8%; !* 右内边距 *!
+  //padding-bottom: 26%; !* 右内边距 *!*/
 }
 
 .top {
   height: 50%;
-//background-color: rgba(111, 199, 76, 0.7);
+/*
+background-color: rgba(111, 199, 76, 0.7);
+*/
 }
 
 .bottom {
@@ -93,10 +95,14 @@
 }
 
 .card2 {
+  /*
   //flex: 1 1 25%;
+  */
   color: #ffffff;
   background-color: rgba(61, 57, 71, 0.7);
+  /*
   //padding: 0px 10px;
+  */
   height: 29%;
   width: 32%;
   border-radius: 10px;
@@ -104,7 +110,9 @@
 .card3 {
   color: #ffffff;
   height: 60%;
+  /*
   //background-color: rgba(92, 49, 197, 0.7);
+  */
   top:40%;
   width: 100%;
 }

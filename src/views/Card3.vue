@@ -70,7 +70,6 @@
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-//background-color: rgba(42, 151, 210, 0.7);
   padding-left: 10px;  /* 左内边距 */
   padding-right: 8%; /* 右内边距 */
   padding-bottom: 26%; /* 右内边距 */
@@ -78,7 +77,6 @@
 
 .top {
   height: 50%;
-//background-color: rgba(111, 199, 76, 0.7);
 }
 
 .bottom {

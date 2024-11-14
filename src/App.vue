@@ -8,13 +8,15 @@ import Head from './components/home/Head.vue'
   <header>
     <HomePage/>
   </header>
-  <div style="position: absolute; top:90%" class="center">
+
+  <div style="position: absolute; top:5%; width: 100%;">
+    <Head/>
+  </div>
+
+  <div style="position: absolute; top:92%;" class="center">
     <center>
       <CrayonClock/>
     </center>
-    <div>
-      <Head/>
-    </div>
     <!-- 备案号 -->
     <footer>
       <p style="text-align: center; margin-top: 20px;">

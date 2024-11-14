@@ -1,6 +1,6 @@
 <template>
   <div class="about" style="position: fixed;top: 8%;" >
-    <h1>This is an about page</h1>
+    <h1>代码事业</h1>
   </div>
 </template>
 

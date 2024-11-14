@@ -4,11 +4,11 @@
       <li :class="{'nav-item': true, active: isActive('/')}" @click="changeColor">
         <router-link to="/">主页</router-link>
       </li>
-      <li :class="{'nav-item': true, active: isActive('/about')}">
-        <router-link to="/about">Go-代码示例</router-link>
-      </li>
       <li :class="{'nav-item': true, active: isActive('/card2')}">
         <router-link to="/card2">笔记</router-link>
+      </li>
+      <li :class="{'nav-item': true, active: isActive('/about')}">
+        <router-link to="/about">Go-代码示例</router-link>
       </li>
       <li :class="{'nav-item': true, active: isActive('/card3')}">
         <router-link to="/card3">后台系统</router-link>
@@ -101,7 +101,7 @@ export default {
   text-decoration: none;
   text-align: center; /* 文字居中 */
   padding: 0.5rem 1rem;
-//background-color: #2fb8d7;
+/*background-color: #2fb8d7;*/
 }
 
 .nav-item a:hover {

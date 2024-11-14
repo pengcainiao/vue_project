@@ -1,98 +1,88 @@
 <template>
-  <div class="leftColumn">
-    <div class="card1">
-      <p></p>
+  <div class="layout">
+    <div class="main-content">
+      <h1>主要内容</h1>
+      <p>这里是主内容区域，放置文章、博客内容等。</p>
+      <div>
+        <h1>代码高亮示例</h1>
+        <HighlightCode language="javascript">
+          cars=["BMW",  "Volvo","Saab","Ford"];
+          var i=0;
+          while (cars[i])
+          {
+          document.write(cars[i] + "<br>");
+          i++;
+          }
+        </HighlightCode>
+      </div>
     </div>
-  </div>
-
-  <div class="rightSide">
-    <div class="rightColumn top">
-      <p>Right Column Top</p>
-    </div>
-
-    <div class="rightColumn bottom">
-      <div class="card2">
-        <p></p>
-      </div>
-      <div class="card2">
-        <p></p>
-      </div>
-      <div class="card2">
-        <p></p>
-      </div>
-      <div class="card2">
-        <p></p>
-      </div>
-      <div class="card2">
-        <p></p>
-      </div>
-      <div class="card2">
-        <p></p>
-      </div>
+    <div class="sidebar">
+      <h2>侧边栏</h2>
+      <ul>
+        <li>最新文章</li>
+        <li>推荐阅读</li>
+        <li>标签</li>
+        <li>友情链接</li>
+      </ul>
     </div>
   </div>
 </template>
 
-<style scoped>
-.leftColumn {
-  position: fixed;
-  left: 0;
-  width: 50%;
-  height: 90%;
-  top: 8%;
-}
+<script  setup lang="ts">
+import HighlightCode from '../components/home/HighlightCode.vue';
 
-.card1 {
-  position: absolute;
-  width: 70%;
-  color: #ffffff;
-  background-color: rgba(77, 27, 203, 0.7);
-  padding: 20px;
-  height: 25%;
-  top: 50%;
-  left: 8%;
-  border-radius: 20px;
-}
-
-
-.rightSide {
-  position: fixed;
-  right: 20px;
-  width: 50%;
-  height: 90%;
-  top: 8%;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.rightColumn {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-//background-color: rgba(42, 151, 210, 0.7);
-  padding-left: 10px;  /* 左内边距 */
-  padding-right: 8%; /* 右内边距 */
-  padding-bottom: 26%; /* 右内边距 */
-}
-
-.top {
-  height: 50%;
-//background-color: rgba(111, 199, 76, 0.7);
-}
-
-.bottom {
-  height: 50%;
-}
-
-.card2 {
-  flex: 1 1 25%;
-  color: #ffffff;
-  background-color: rgba(61, 57, 71,0.7);
-  padding: 20px;
-  height: 28%;
-  border-radius: 10px;
-}
-</style>
-<script setup lang="ts">
+// 示例代码字符串
 </script>
+
+  <style scoped>
+    .layout {
+      display: grid;
+      grid-template-columns: 3fr 1fr;
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    .main-content {
+      background-color: #ffffff;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+    }
+
+    .sidebar {
+      background-color: #f4f4f4;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+    }
+
+    h1, h2 {
+      font-weight: bold;
+      color: #333;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #666;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin: 10px 0;
+      padding: 10px;
+      background-color: #ffffff;
+      border-radius: 4px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      color: #333;
+    }
+  </style>
+
