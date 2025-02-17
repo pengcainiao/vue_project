@@ -9,7 +9,7 @@ import Head from './components/home/Head.vue'
     <HomePage/>
   </header>
 
-  <div style="position: absolute; top:5%; width: 100%;">
+  <div style="position: absolute; top:5%; max-height: 90%; width: 100%;">
     <Head/>
   </div>
 

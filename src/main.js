@@ -8,8 +8,13 @@ import 'swiper/swiper-bundle.css';
 import 'highlight.js/styles/atom-one-dark.css'
 import 'highlight.js/lib/common'
 import hljsVuePlugin from '@highlightjs/vue-plugin'
-import HighlightCode from './components/home/HighlightCode.vue';
 
+
+
+const  texts= {
+    'hc':'giugiugiugui',
+    'zvbv':'gu'
+}
 
 const app = createApp(App)
 app.use(router)

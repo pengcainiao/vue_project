@@ -1,5 +1,6 @@
 <template>
   <div class="hljs-container">
+    <div class="biaoti">{{ biaoti }}</div>
     <button @click="toggleCode" class="toggle-button">{{ isExpanded ? '收起' : '展开' }}</button>
     <button @click="copyCode" class="copy-button">复制</button>
     <pre :style="preStyle" ref="preElement">
@@ -12,13 +13,13 @@
 import hljs from 'highlight.js';
 import Clipboard from 'clipboard';
 
-
 export default {
   props: {
     language: {
       type: String,
       default: 'plaintext'
-    }
+    },
+    biaoti:String
   },
 
   data() {
@@ -66,19 +67,28 @@ export default {
 
 <style>
 
+
 .hljs-container {
-  top: 25px;
+  top: 8px;
   position: relative;
   display: block;
   width: 90%;
   padding: 40px 5px 2px;
   overflow-x: hidden;
-  line-height: 30px;
+  line-height: 24px;
   text-align: left;
   background: #ffffff;
   box-shadow: 0 10px 30px 0 rgba(73, 69, 69, 0.4);
   border-radius: 10px; /* 这里设置圆角半径 */
   margin: 10px 10px;
+}
+
+.biaoti {
+  position: absolute;
+  top: 10px; /* Align with the pseudo element */
+  left: 85px; /* Give space for the color circles */
+  font-size: 20px;
+  font-weight: bold;
 }
 
 .hljs-container::before {
