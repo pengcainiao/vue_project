@@ -8,7 +8,7 @@
     />
     <ul v-if="filteredTopics.length" class="topics-list">
       <li v-for="topic in filteredTopics" :key="topic.route" class="topic-item">
-        <a :href="topic.route">{{topic.title }}</a>
+        <router-link :to="topic.route">{{topic.title }}</router-link>
       </li>
     </ul>
     <p v-else class="no-results">没有找到相关内容。。。</p>
