@@ -2,13 +2,16 @@
   <div class="layout">
     <div class="main-content">
       <h1>主要内容</h1>
-      <h2>执行顺序和作用域内变量在传递时的特点</h2>
       <div>
+        <h3>————————————————————————</h3>
         <h3>defer 的执行顺序</h3>
-        <HighlightCode language="golang" biaoti="defer 语句是按照后进先出的顺序执行的">package main
+        <HighlightCode language="golang" biaoti="defer 语句是按照后进先出的顺序执行的">
+          package main
+
           import (
           "fmt"
           )
+
           func main() {
           fmt.Println("A")
 
@@ -16,10 +19,18 @@
           defer fmt.Println("C")
 
           fmt.Println("D")
+          // 输出结果
+          //A
+          //D
+          //C
+          //B
           }
+
         </HighlightCode>
+        <h3>————————————————————————</h3>
         <h3>作用域内变量在传递时的特点</h3>
-        <HighlightCode language="golang" biaoti="捕获变量的当前状态">package main
+        <HighlightCode language="golang" biaoti="捕获变量的当前状态">
+          package main
 
           import (
           "fmt"
@@ -32,21 +43,27 @@
 
           x = 20
           fmt.Println(x)
+          //输出结果
+          //20
+          //10
           }
         </HighlightCode>
+        <h3>————————————————————————</h3>
+        <HighlightCodeClear language="golang" biaoti="特点总结">
+          1.defer 语句用于在函数结束时执行特定操作，方便资源管理和错误处理。
 
+          2.defer 的执行顺序是后进先出，即最后定义的先执行。
+
+          3.defer 的参数在声明时求值，延迟执行它们的主体。
+
+          4.defer 可以用于文件处理、锁管理等场景，以确保资源的正确释放，提升代码的可读性和安全性。
+
+          5.defer 语句的执行不会返回值，它仅用于在函数结束时执行特定操作。
+        </HighlightCodeClear>
       </div>
     </div>
     <div class="sidebar">
       <Search></Search>
-      <h2>侧边栏</h2>
-      <ul>
-        <li>最新文章</li>
-        <li>推荐阅读</li>
-        <li>标签</li>
-        <li>友情链接</li>
-
-      </ul>
     </div>
 
   </div>
@@ -55,62 +72,7 @@
 <script setup lang="ts">
 import HighlightCode from '../../components/home/HighlightCode.vue';
 import Search from '../../components/home/Search.vue';
+import HighlightCodeClear from "@/components/home/HighlightCodeClear.vue";
 
 // 示例代码字符串
 </script>
-
-<style scoped>
-.layout {
-  display: grid;
-  grid-template-columns: 3fr 1fr;
-  gap: 20px;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 20px;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
-.main-content {
-  min-height: 80vh;
-  background-color: #ffffff;
-  padding: 20px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  border-radius: 8px;
-}
-
-.sidebar {
-  max-height: 40vh;
-
-  background-color: #f4f4f4;
-  padding: 20px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  border-radius: 8px;
-}
-
-h1, h2 {
-  font-weight: bold;
-  color: #333;
-}
-
-p {
-  font-size: 16px;
-  line-height: 1.6;
-  color: #666;
-}
-
-ul {
-  list-style: none;
-  padding: 0;
-}
-
-li {
-  margin: 10px 0;
-  padding: 10px;
-  background-color: #ffffff;
-  border-radius: 4px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  color: #333;
-}
-</style>
-

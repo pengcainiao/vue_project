@@ -21,8 +21,11 @@
 </template>
 
 <script>
+import CrayonClock from "@/components/home/TimeClock.vue";
+
 export default {
   name: 'Header',
+  components: {CrayonClock},
   data() {
     return {
       startX: 0,

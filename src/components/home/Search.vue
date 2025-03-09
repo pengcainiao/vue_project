@@ -1,12 +1,17 @@
 <template>
-  <div>
-    <input type="text" v-model="searchQuery" placeholder="Search topics..." />
-    <ul v-if="filteredTopics.length">
-      <li v-for="topic in filteredTopics" :key="topic.route">
-        <a :href="topic.route">{{ topic.title }}</a>
+  <div class="search-container">
+    <input
+        type="text"
+        v-model="searchQuery"
+        placeholder="Search topics..."
+        class="search-input"
+    />
+    <ul v-if="filteredTopics.length" class="topics-list">
+      <li v-for="topic in filteredTopics" :key="topic.route" class="topic-item">
+        <a :href="topic.route">{{topic.title }}</a>
       </li>
     </ul>
-    <p v-else>没有找到相关内容。。。</p>
+    <p v-else class="no-results">没有找到相关内容。。。</p>
   </div>
 </template>
 
@@ -16,9 +21,12 @@ export default {
     return {
       searchQuery: '',
       topics: [
-        { title: 'defer', route: '../views/code_view/defer.vue' },
-        { title: 'Advanced JavaScript', route: '/topics/advanced-javascript' },
-        { title: 'Web Development Tips', route: '/topics/web-development-tips' },
+        { title: 'defer的作用和特点', route: '/views/code_view/defer.vue' },
+        { title: 'go在运行的过程中，如何判断变量类型', route: '/views/code_view/variateType.vue' },
+        { title: 'Go语言中,方法(method)和函数(function)的差异', route: '/views/code_view/methodAndFunction.vue' },
+        { title: 'context.WithCancel 和 context.WithTimeout的使用技巧', route: '/views/code_view/contextGo.vue' },
+        { title: 'Mutex（互斥锁）和 RWMutex（读写锁）', route: '/views/code_view/syncMutex.vue' },
+        { title: '切片扩容实现的原理', route: '/views/code_view/append.vue' },
         // 更多主题...
       ]
     };
@@ -32,3 +40,55 @@ export default {
   }
 };
 </script>
+
+<style>
+.search-container {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  background-color: #f9f9f9;
+  //position: absolute;
+}
+
+.search-input {
+  width: 100%;
+  padding:10px 2px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #007BFF;
+}
+
+.topics-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.topic-item {
+  margin: 10px 0;
+}
+
+.topic-item a {
+  text-decoration: none;
+  color: #282828;
+  font-weight: 500;
+}
+
+.topic-item a:hover {
+  text-decoration: underline;
+  color: #007BFF;
+}
+
+.no-results {
+  color: #777;
+  font-style: italic;
+}
+</style>

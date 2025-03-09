@@ -43,7 +43,9 @@ export default {
     }
   },
   mounted() {
-    hljs.highlightElement(this.$refs.codeBlock);
+    const codeBlock = this.$refs.codeBlock;
+    codeBlock.textContent = this.adjustCodeIndentation(codeBlock.textContent);
+    hljs.highlightElement(codeBlock);
     this.clipboard = new Clipboard(this.$el.querySelector('.copy-button'), {
       text: () => this.$refs.codeBlock.textContent
     });
@@ -60,6 +62,33 @@ export default {
     },
     copyCode() {
       // Clipboard.js handles the copy action
+    },
+    removeLeadingWhitespace(codeBlock) {
+      // Remove leading whitespace and empty lines
+      let codeContent = codeBlock.textContent;
+      codeContent = codeContent.replace(/^\s*[\r\n]/, ''); // Remove leading newline
+      codeBlock.textContent = codeContent;
+    },    adjustCodeIndentation(code) {
+      // Split lines
+      const lines = code.split('\n');
+
+      // Remove empty lines at the start
+      while (lines.length > 0 && lines[0].trim() === '') {
+        lines.shift();
+      }
+
+      if (lines.length === 0) return code; // just in case all lines are stripped
+
+      // Determine the indentation of the first line that has text
+      const leadingWhitespaceOnFirstLine = lines[0].match(/^\s*/)[0].length;
+
+      // Remove calculated leading whitespace from each line
+      const adjustedLines = lines.map(line =>
+          line.slice(leadingWhitespaceOnFirstLine)
+      );
+
+      // Join lines back to a single string
+      return adjustedLines.join('\n');
     }
   }
 };

@@ -1,6 +1,6 @@
 <template>
   <div class="about" style="position: fixed;top: 8%;" >
-    <h1>代码事业</h1>
+    <h1>代码示例</h1>
   </div>
 </template>
 

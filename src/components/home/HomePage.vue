@@ -14,6 +14,7 @@ import {reactive} from 'vue'
 import {loadFull} from "tsparticles"
 import type {Engine} from 'tsparticles-engine'
 import backgroundImage from '@/assets/background1.jpg'
+import CrayonClock from "@/components/home/TimeClock.vue";
 
 const particlesInit = async (engine: Engine) => {
   await loadFull(engine)

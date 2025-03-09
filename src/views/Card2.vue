@@ -33,36 +33,6 @@ import Search from '../components/home/Search.vue';
 
 <style scoped>
 
-.layout {
-  display: grid;
-  grid-template-columns: 3fr 1fr;
-  gap: 20px;
-  max-width: 1200px;
-  margin: 0 auto;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-  max-height: 54px;
-  padding: 20px;
-}
-
-.main-content {
-  background-color: #ffffff;
-  padding: 20px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  border-radius: 8px;
-  border: 50px;
-}
-
-.sidebar {
-  position: fixed;
-  left: 70%;
-  max-height: 40vh;
-  background-color: #f4f4f4;
-  padding: 20px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  border-radius: 8px;
-}
-
 h1, h2 {
   font-weight: bold;
   color: #333;
