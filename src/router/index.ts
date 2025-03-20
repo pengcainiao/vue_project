@@ -8,7 +8,10 @@ import variateType from "../views/code_view/variateType.vue";
 import methodAndFunction from "../views/code_view/methodAndFunction.vue";
 import contextGo from "../views/code_view/contextGo.vue";
 import syncMutex from "../views/code_view/syncMutex.vue";
-import append from "../views/code_view/append.vue";
+import append from "../views/code_view/sliceAppend.vue";
+import mapDetail from "../views/code_view/mapDetail.vue";
+import channelDetail from "../views/code_view/channelDetail.vue";
+import mutexDetail from "../views/code_view/mutexDetail.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -55,9 +58,21 @@ const router = createRouter({
       name: 'syncMutex',
       component:syncMutex
     },{
-      path: '/views/code_view/append.vue',
+      path: '/views/code_view/sliceAppend.vue',
       name: 'append',
       component:append
+    },{
+      path: '/views/code_view/mapDetail.vue',
+      name: 'mapDetail',
+      component:mapDetail
+    },{
+      path: '/views/code_view/channelDetail.vue',
+      name: 'channelDetail',
+      component:channelDetail
+    },{
+      path: '/views/code_view/mutexDetail.vue',
+      name: 'mutexDetail',
+      component:mutexDetail
     },
   ]
 })

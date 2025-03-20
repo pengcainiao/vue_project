@@ -22,11 +22,14 @@ export default {
       searchQuery: '',
       topics: [
         { title: 'defer的作用和特点', route: '/views/code_view/defer.vue' },
+        { title: 'map的底层结构实现原理简单理解', route: '/views/code_view/mapDetail.vue' },
         { title: 'go在运行的过程中，如何判断变量类型', route: '/views/code_view/variateType.vue' },
         { title: 'Go语言中,方法(method)和函数(function)的差异', route: '/views/code_view/methodAndFunction.vue' },
         { title: 'context.WithCancel 和 context.WithTimeout的使用技巧', route: '/views/code_view/contextGo.vue' },
-        { title: 'Mutex（互斥锁）和 RWMutex（读写锁）', route: '/views/code_view/syncMutex.vue' },
-        { title: '切片扩容实现的原理', route: '/views/code_view/append.vue' },
+        { title: 'Mutex（互斥锁）和 RWMutex（读写锁）的简单应用', route: '/views/code_view/syncMutex.vue' },
+        { title: '切片扩容实现的原理', route: '/views/code_view/sliceAppend.vue' },
+        { title: 'channel的底层结构实现原理简单理解', route: '/views/code_view/channelDetail.vue' },
+        { title: 'mutex的底层结构实现原理简单理解', route: '/views/code_view/mutexDetail.vue' },
         // 更多主题...
       ]
     };
@@ -43,13 +46,12 @@ export default {
 
 <style>
 .search-container {
-  max-width: 500px;
-  margin: 20px auto;
-  padding: 20px;
+  position:fixed;
+  max-width: 250px;
+  padding:40px 20px 20px;
   border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 5px 10px rgba(0, 0, 0.3, 0.3);
   background-color: #f9f9f9;
-  //position: absolute;
 }
 
 .search-input {
