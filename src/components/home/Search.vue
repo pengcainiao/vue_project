@@ -30,6 +30,7 @@ export default {
         { title: '切片扩容实现的原理', route: '/views/code_view/sliceAppend.vue' },
         { title: 'channel的底层结构实现原理简单理解', route: '/views/code_view/channelDetail.vue' },
         { title: 'mutex的底层结构实现原理简单理解', route: '/views/code_view/mutexDetail.vue' },
+        { title: 'GMP调度模型抽象理解', route: '/views/code_view/GMPDetail.vue' },
         // 更多主题...
       ]
     };

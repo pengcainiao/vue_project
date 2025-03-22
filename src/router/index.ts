@@ -12,6 +12,7 @@ import append from "../views/code_view/sliceAppend.vue";
 import mapDetail from "../views/code_view/mapDetail.vue";
 import channelDetail from "../views/code_view/channelDetail.vue";
 import mutexDetail from "../views/code_view/mutexDetail.vue";
+import GMPDetail from "../views/code_view/GMPDetail.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -73,6 +74,10 @@ const router = createRouter({
       path: '/views/code_view/mutexDetail.vue',
       name: 'mutexDetail',
       component:mutexDetail
+    },{
+      path: '/views/code_view/GMPDetail.vue',
+      name: 'GMPDetail',
+      component:GMPDetail
     },
   ]
 })
