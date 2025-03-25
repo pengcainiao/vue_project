@@ -5,10 +5,10 @@
         <router-link to="/">主页</router-link>
       </li>
       <li :class="{'nav-item': true, active: isActive('/card2')}">
-        <router-link to="/card2">笔记</router-link>
+        <router-link to="/card2">golang笔记</router-link>
       </li>
       <li :class="{'nav-item': true, active: isActive('/about')}">
-        <router-link to="/about">Go-代码示例</router-link>
+        <router-link to="/about">Go-代码实例</router-link>
       </li>
       <li :class="{'nav-item': true, active: isActive('/card3')}">
         <router-link to="/card3">后台系统</router-link>

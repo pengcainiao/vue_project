@@ -13,14 +13,6 @@ import Head from './components/home/Head.vue'
     <Head/>
   </div>
 
-  <div style="position: fixed; top:92%;" class="center">
-    <!-- 备案号 -->
-    <footer>
-      <p style="text-align: center; margin-top: 20px;">
-        <a href="https://beian.miit.gov.cn/" target="_blank" style="color:#ffffff;text-decoration: none;">备案号:鄂ICP备2023017847号-2</a>
-      </p>
-    </footer>
-  </div>
 
 </template>
 

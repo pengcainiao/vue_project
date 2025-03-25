@@ -31,6 +31,7 @@ export default {
         { title: 'channel的底层结构实现原理简单理解', route: '/views/code_view/channelDetail.vue' },
         { title: 'mutex的底层结构实现原理简单理解', route: '/views/code_view/mutexDetail.vue' },
         { title: 'GMP调度模型抽象理解', route: '/views/code_view/GMPDetail.vue' },
+        { title: '条件语句select和switch的差异', route: '/views/code_view/selectSwitch.vue' },
         // 更多主题...
       ]
     };

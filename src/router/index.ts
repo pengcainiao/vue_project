@@ -1,7 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import HomeView from '../views/AboutView.vue'
+import HomeView from '../views/golang_code/tencentcloudEmail.vue'
 import Card from '../views/Card.vue'
-import Card2 from '../views/Card2.vue'
+import Card2 from '../views/code_view/defer.vue'
 import Card3 from '../views/Card3.vue'
 import defer from '../views/code_view/defer.vue'
 import variateType from "../views/code_view/variateType.vue";
@@ -13,6 +13,13 @@ import mapDetail from "../views/code_view/mapDetail.vue";
 import channelDetail from "../views/code_view/channelDetail.vue";
 import mutexDetail from "../views/code_view/mutexDetail.vue";
 import GMPDetail from "../views/code_view/GMPDetail.vue";
+import selectSwitch from "../views/code_view/selectSwitch.vue";
+
+import tencentCloudEmail from "../views/golang_code/tencentcloudEmail.vue";
+import qqEmail from "../views/golang_code/qqEmail.vue";
+import verifyEmailFormat from "../views/golang_code/verifyEmailFormat.vue";
+import errorsNew from "../views/golang_code/errorsNew.vue";
+import deferFor from "../views/golang_code/deferFor.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -75,9 +82,33 @@ const router = createRouter({
       name: 'mutexDetail',
       component:mutexDetail
     },{
+      path: '/views/code_view/selectSwitch.vue',
+      name: 'selectSwitch',
+      component:selectSwitch
+    },{
       path: '/views/code_view/GMPDetail.vue',
       name: 'GMPDetail',
       component:GMPDetail
+    },{
+      path: '/views/golang_code/tencentcloudEmail.vue',
+      name: 'tencentCloudEmail',
+      component:tencentCloudEmail
+    },{
+      path: '/views/golang_code/qqEmail.vue',
+      name: 'qqEmail',
+      component:qqEmail
+    },{
+      path: '/views/golang_code/verifyEmailFormat.vue',
+      name: 'verifyEmailFormat',
+      component:verifyEmailFormat
+    },{
+      path: '/views/golang_code/deferFor.vue',
+      name: 'deferFor',
+      component:deferFor
+    },{
+      path: '/views/golang_code/errorsNew.vue',
+      name: 'errorsNew',
+      component:errorsNew
     },
   ]
 })
