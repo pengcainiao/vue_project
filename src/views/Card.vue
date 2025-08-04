@@ -22,7 +22,9 @@
         </router-link>
       </div>
       <div class="card2">
-        <p></p>
+        <router-link style="text-decoration: none; position:relative;" to="/views/redis/delPolicy.vue">
+          <div class="card-text"> redis笔记</div>
+        </router-link>
       </div>
       <div class="card2">
         <p></p>

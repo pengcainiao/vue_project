@@ -21,6 +21,9 @@ import verifyEmailFormat from "../views/golang_code/verifyEmailFormat.vue";
 import errorsNew from "../views/golang_code/errorsNew.vue";
 import deferFor from "../views/golang_code/deferFor.vue";
 
+import delPolicy from "../views/redis/delPolicy.vue";
+import memPolicy from "../views/redis/memPolicy.vue";
+
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
@@ -109,6 +112,14 @@ const router = createRouter({
       path: '/views/golang_code/errorsNew.vue',
       name: 'errorsNew',
       component:errorsNew
+    },{
+      path: '/views/redis/delPolicy.vue',
+      name: 'delPolicy',
+      component:delPolicy
+    },{
+      path: '/views/redis/memPolicy.vue',
+      name: 'memPolicy',
+      component:memPolicy
     },
   ]
 })

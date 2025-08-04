@@ -20,7 +20,7 @@
   </div>
 </template>
 <script setup lang="ts">
-import HighlightCode from "@/components/home/HighlightCode.vue";
-import Search from "@/components/home/Search.vue";
+import HighlightCode from "../../components/home/HighlightCode.vue";
+import Search from "../../components/home/Search.vue";
 </script>
 
